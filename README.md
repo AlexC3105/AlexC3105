@@ -1,6 +1,6 @@
 # Alexandr Climenco
 
-**Operations & Program Leadership | Technology Integration | FinTech & Blockchain**
+**Operations & Program Leadership | Technology Integration | FinTech | Blockchain | AI**
 
 I bring over 18 years of professional experience across operations, manufacturing, workforce leadership, process improvement and business transformation.
 
